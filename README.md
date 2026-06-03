@@ -8,7 +8,7 @@ Vehicles are identified using RFID cards, toll charges are deducted automaticall
 
 ## 📹 Demo Video
 
-[![Demo Video](https://img.shields.io/badge/YouTube-Demo%20Video-red?logo=youtube)](https://youtu.be/2pIF3sLt6po)
+[![Demo Video](https://img.shields.io/badge/YouTube-Demo%20Video-red?logo=youtube)](https://youtu.be/GbFLJTmoo-w)
 
 ---
 
@@ -339,10 +339,10 @@ Python checks MySQL database
 
 ## 👤 Author
 
-**Mayank Jain**  
+**Ashish Sharma**  
 IoT, Robotics and Automation Enthusiast
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/MayankJain-22)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/Ashish-Dev05)
 
 ---
 
